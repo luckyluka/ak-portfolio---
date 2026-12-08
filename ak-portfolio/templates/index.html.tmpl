@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>{{.Title}}</title>
+    <meta name="description" content="{{.Desc}}">
+{{- if .NoIndex}}
+    <meta name="robots" content="noindex">
+{{- else}}
+    <link rel="canonical" href="{{.Canonical}}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ana Kavčič">
+    <meta property="og:locale" content="sl_SI">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="{{.Title}}">
+    <meta property="og:description" content="{{.Desc}}">
+    <meta property="og:url" content="{{.Canonical}}">
+    <meta property="og:image" content="{{.OGImage}}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{{.JSONLD}}</script>
+{{- end}}
+
+    <!-- GDPR: consider self-hosting Bodoni Moda instead of loading it from Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,400&display=swap">
+
+    <link rel="stylesheet" href="/style.css?v={{.Ver}}">
+</head>
+
+<body data-s="{{.State}}">
+
+<div id="app">
+
+    <a class="logo" href="/" aria-label="Domov / Home" data-go="home">
+        <span class="mark" aria-hidden="true"></span>
+    </a>
+
+    <main class="stage">
+
+        <section class="panel" data-p="home" aria-label="Home">
+            <span class="lbl" id="num">{{.Num}}</span>
+        </section>
+
+        <!-- ABOUT -->
+
+        <section class="panel{{panelClass .State "about"}}" data-p="about" aria-label="O meni / About me">
+
+            <a class="tab" href="/o-meni" data-go="about">
+                <span class="lbl">
+                    o meni <em lang="en">about me</em>
+                </span>
+            </a>
+
+            <div class="body">
+
+                <a class="lbl" href="/o-meni" data-go="about">
+                    o meni <em lang="en">about me</em>
+                </a>
+
+                <div class="home">
+
+                    <h1 class="home-title h1">
+                        Ana Kavčič
+                    </h1>
+
+                    <p class="home-description t1 sub">
+                        <b>oblikovalka</b> grafičnih in interaktivnih komunikacij
+                        <em lang="en">
+                            Graphic &amp; Interactive Communication Designer
+                        </em>
+                    </p>
+
+                    <a class="home-more rm" href="/o-meni" data-go="about">
+                        <span>preberi več</span>
+                        <i></i>
+                        <em lang="en">read more</em>
+                    </a>
+
+                </div>
+
+                <div class="full">
+
+                    <div class="ab">
+
+                        <div class="ph">
+                            <img src="/ana.jpg" alt="Portret Ane Kavčič" width="528" height="832">
+                        </div>
+
+                        <div class="col">
+
+                            <p>
+                                Sem Ana, <b>samostojna oblikovalka vidnih sporočil</b>.
+                                V grafičnem oblikovanju delujem že več kot desetletje,
+                                del te poti sem prehodila tudi znotraj dveh studiev.
+                            </p>
+
+                            <p>
+                                Ustvarila sem kar nekaj uspešnih zgodb z naročniki —
+                                pa tudi nekaj manj uspešnih, ki so me naučile največ.
+                                <b>
+                                    Najbolje delujem, kadar je komunikacija jasna
+                                    in zaupanje trdno.
+                                </b>
+                            </p>
+
+                            <p>
+                                Oblikovanje se začne, še preden je karkoli vidno:
+                                najprej skupaj ugotovimo, kaj ponujate, spoznamo vašo
+                                ciljno publiko ter določimo, v kakšnem zaporedju naj
+                                pride sporočilo do izraza — ne glede na to, ali imate
+                                idejo že izoblikovano ali šele v mislih.
+                                <b>
+                                    Rezultat je vizualna podoba, ki jo lahko brez
+                                    pomislekov postavite pred svoje stranke.
+                                </b>
+                            </p>
+
+                            <p>
+                                Posebej rada sodelujem z ženskami, ki vodijo svoj posel,
+                                ter manjšimi obrtniki in ustvarjalci — a vrata rade volje
+                                odprem tudi drugim.
+                            </p>
+
+                            <p>
+                                Delujem iz Tolmina, v živo ali na daljavo, tudi kot del
+                                ekipe Studio Kavla.
+                            </p>
+
+                        </div>
+
+                        <div class="col en" lang="en">
+
+                            <p>
+                                I’m Ana, an independent visual communication designer.
+                                I have been working in graphic design for over a decade,
+                                a journey that has included time spent working within
+                                two design studios.
+                            </p>
+
+                            <p>
+                                I have built many successful stories with clients—as well
+                                as a few less successful ones, which taught me the most.
+                                I work best when communication is clear and trust is solid.
+                            </p>
+
+                            <p>
+                                The design process begins before anything is actually
+                                visible: first, we identify what you offer, get to know
+                                your target audience, and determine the best way to convey
+                                your message—regardless of whether your idea is fully formed
+                                or still just a concept.
+                                The result is a visual identity you can confidently
+                                present to your clients.
+                            </p>
+
+                            <p>
+                                I particularly enjoy collaborating with female entrepreneurs,
+                                small-scale artisans, and creatives—though I am always happy
+                                to work with others as well.
+                            </p>
+
+                            <p>
+                                I operate out of Tolmin, working either in person or remotely,
+                                and am also part of the Studio Kavla team.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <a class="pill" href="/vprasaj" data-go="ask">
+                        <span>Povežimo se, povejte mi o svoji ideji.</span>
+                        <i></i>
+                        <em lang="en">Let’s connect &amp; tell me about your idea.</em>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WORK -->
+
+        <section class="panel{{panelClass .State "work"}}" data-p="work" aria-label="Delo / Work">
+
+            <a class="tab" href="/delo" data-go="work">
+                <span class="lbl">
+                    delo <em lang="en">work</em>
+                </span>
+            </a>
+
+            <div class="body">
+
+                <a class="lbl" href="/delo" data-go="work">
+                    delo <em lang="en">work</em>
+                </a>
+
+                <div class="home">
+
+                    <p class="work-chip chip">
+                        portfélj <em lang="en">portfolio</em>
+                    </p>
+
+                    <p class="work-tags tags">
+                        <span>ZASNOVA CGP</span>
+                        <span>UX/UI</span>
+                        <span>WEB</span>
+                        <span>TISK</span>
+                        <span>PUBLIKACIJE</span>
+                    </p>
+
+                    <p class="work-tags-light tags l" lang="en">
+                        <span>BRANDING STRATEGY</span>
+                        <span>UX/UI</span>
+                        <span>WEB</span>
+                        <span>PRINT</span>
+                        <span>EDITORIAL</span>
+                    </p>
+
+                    <a class="work-more rm" href="/delo" data-go="work">
+                        <span>preberi več</span>
+                        <i></i>
+                        <em lang="en">read more</em>
+                    </a>
+
+                </div>
+
+                <div class="full">
+
+                    <div class="proj">
+
+                        <h2 class="h1" id="pt">{{.First.Title}}</h2>
+
+                        <div class="shot" id="ps">
+                            <img id="pi" src="/{{.First.Image}}" alt="{{.First.Alt}}" width="1221" height="700" loading="lazy">
+                        </div>
+
+                        <div class="capr">
+
+                            <button class="arr" id="prev" aria-label="Prejšnji projekt / Previous project"></button>
+
+                            <p class="cap" id="pc" aria-live="polite">{{.First.SL}} <em lang="en">{{.First.EN}}</em></p>
+
+                            <button class="arr" id="next" aria-label="Naslednji projekt / Next project"></button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ASK -->
+
+        <section class="panel{{panelClass .State "ask"}}" data-p="ask" aria-label="Vprašaj / Ask">
+
+            <a class="tab" href="/vprasaj" data-go="ask">
+                <span class="lbl">
+                    vprašaj <em lang="en">ask</em>
+                </span>
+            </a>
+
+            <div class="body">
+
+                <a class="lbl" href="/vprasaj" data-go="ask">
+                    vprašaj <em lang="en">ask</em>
+                </a>
+
+                <div class="home">
+
+                    <p class="ask-description t1 reg">
+                        Ne glede na to, ali imate idejo že izoblikovano ali jo šele iščete —
+                        napišite mi. Skupaj lahko ugotovimo, kaj potrebujete.
+
+                        <em lang="en">
+                            Whether your idea is fully formed or still taking shape —
+                            write to me. We’ll work out what you need together.
+                        </em>
+                    </p>
+
+                    <!-- TODO: replace with Ana's real email and phone -->
+                    <a class="ask-email rm" href="mailto:ana@example.com">
+                        <span>napišite sporočilo</span>
+                        <i></i>
+                        <em lang="en">write an email</em>
+                    </a>
+
+                    <a class="ask-phone rm" href="tel:+38600000000">
+                        <span>pokličite me</span>
+                        <i></i>
+                        <em lang="en">call me</em>
+                    </a>
+
+                </div>
+
+                <div class="full">
+
+                    <div class="hello">
+                        <span>Živjo!</span>
+                        <i></i>
+                        <em lang="en">Hello!</em>
+                    </div>
+
+                    <form id="form">
+
+                        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                        <div class="fld">
+                            <input id="f1" name="first" autocomplete="given-name" placeholder=" " required maxlength="100" aria-label="Ime / First name">
+                            <label for="f1" aria-hidden="true">
+                                <span>Ime</span>
+                                <em lang="en">First name</em>
+                            </label>
+                        </div>
+
+                        <div class="fld">
+                            <input id="f2" name="last" autocomplete="family-name" placeholder=" " maxlength="100" aria-label="Priimek / Last name">
+                            <label for="f2" aria-hidden="true">
+                                <span>Priimek</span>
+                                <em lang="en">Last name</em>
+                            </label>
+                        </div>
+
+                        <div class="fld">
+                            <input id="f3" name="email" type="email" autocomplete="email" placeholder=" " required maxlength="200" aria-label="Email">
+                            <label for="f3" aria-hidden="true">
+                                <span>Email</span>
+                                <em lang="en">Email</em>
+                            </label>
+                        </div>
+
+                        <div class="tg">
+                            <div>
+                                <label for="f4">Zanima me</label>
+                                <em lang="en">I’m looking for</em>
+                            </div>
+                            <textarea id="f4" name="msg" required maxlength="5000"></textarea>
+                        </div>
+
+                        <button class="send" type="submit">
+                            <span>Pošlji</span>
+                            <i></i>
+                            <em lang="en">Send</em>
+                        </button>
+
+                        <p class="ok" id="ok" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script type="application/json" id="site-data">{{.SiteData}}</script>
+<script src="/script.js?v={{.Ver}}"></script>
+
+</body>
+</html>
